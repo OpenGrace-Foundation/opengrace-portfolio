@@ -24,6 +24,6 @@ This public copy was curated from a **private** engineering repository. Referenc
 | Bounded independent review | `ai-workers/tasks/AI-WORKFLOW-001-P6-L01/review.yaml` | `eb27e3a5bff927d699c85c162fe90b61b657af17`, specific PASS with outstanding findings |
 | Outbound authentication | `work-records/2026-11-05-outbound-service-v8-auth/README.md` | `main`, deployment observation and user-run test record |
 
-**Sanitization:** No private Git history, credentials, internal account identifiers, private branch contents in bulk, authorization policies, actual customer records, runtime endpoints or infrastructure inventory were transferred. Source paths and commit IDs serve as provenance labels; the public reviewer can inspect only the curated public artifacts.
+**Sanitization:** No private Git history, credentials, internal account identifiers, private branch contents in bulk, authorization policies, actual customer records, runtime endpoints or infrastructure inventory were transferred. Published F07 files are adapted for standalone demonstration (imports, F07-only schema, and removal of one private-fixture compatibility test). The delegation excerpt is newly adapted, not a verbatim private-source copy. Source paths and commit IDs serve as provenance labels; the public reviewer can inspect only the curated public artifacts.
 
 **Limitation:** Publication itself does not provide independent access to the source repository or verify private-source authenticity. Request explicit separate access if an audit requires the private originals.

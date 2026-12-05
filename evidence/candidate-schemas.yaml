@@ -1,0 +1,442 @@
+forms:
+  F07:
+    source:
+      path: docs/standards/forms/F07-ProgressForm.yaml
+      ref: 329a5f9d58d913459de12f412ea08b5f2fa4a279
+    max_bytes: 4000
+    schema:
+      type: object
+      properties:
+        authorization_ref:
+          type: object
+          properties:
+            repository:
+              type: string
+              minLength: 1
+            branch:
+              type: string
+              minLength: 1
+            path:
+              type: string
+              minLength: 1
+            revision:
+              type: string
+              pattern: ^[0-9a-f]{40}$
+          required:
+          - path
+          additionalProperties: false
+        blockers:
+          anyOf:
+          - type: array
+            items:
+              anyOf:
+              - type: string
+                minLength: 1
+              - type: object
+                properties:
+                  operation:
+                    type: string
+                    minLength: 1
+                  reason:
+                    type: string
+                    minLength: 1
+                  resolution_required:
+                    type: string
+                    minLength: 1
+                required:
+                - operation
+                - reason
+                - resolution_required
+                additionalProperties: false
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        checkpoint_ref:
+          type: object
+          properties:
+            repository:
+              type: string
+              minLength: 1
+            branch:
+              type: string
+              minLength: 1
+            path:
+              type: string
+              minLength: 1
+            revision:
+              type: string
+              pattern: ^[0-9a-f]{40}$
+          required:
+          - path
+          - revision
+          additionalProperties: false
+        completed:
+          anyOf:
+          - type: array
+            items:
+              type: string
+              minLength: 1
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        decisions:
+          anyOf:
+          - type: array
+            items:
+              type: string
+              minLength: 1
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        entries:
+          anyOf:
+          - type: array
+            items:
+              type: object
+              properties:
+                id:
+                  type: string
+                  minLength: 1
+                ref:
+                  type: object
+                  properties:
+                    repository:
+                      type: string
+                      minLength: 1
+                    branch:
+                      type: string
+                      minLength: 1
+                    path:
+                      type: string
+                      minLength: 1
+                    revision:
+                      anyOf:
+                      - type: string
+                        pattern: ^[0-9a-f]{40}$
+                      - type: 'null'
+                  required:
+                  - path
+                  additionalProperties: false
+                load:
+                  enum:
+                  - IMMEDIATE
+                  - ON_DEMAND
+                description:
+                  type:
+                  - string
+                  - 'null'
+              required:
+              - id
+              - ref
+              additionalProperties: false
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        evidence_refs:
+          anyOf:
+          - type: array
+            items:
+              type: object
+              properties:
+                repository:
+                  type: string
+                  minLength: 1
+                branch:
+                  type: string
+                  minLength: 1
+                path:
+                  type: string
+                  minLength: 1
+                revision:
+                  anyOf:
+                  - type: string
+                    pattern: ^[0-9a-f]{40}$
+                  - type: 'null'
+              required:
+              - path
+              additionalProperties: false
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        focus:
+          type: string
+          minLength: 1
+        id:
+          type: string
+          minLength: 1
+        in_progress:
+          anyOf:
+          - type: array
+            items:
+              type: string
+              minLength: 1
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        last_updated:
+          type: string
+          minLength: 1
+        next_action:
+          anyOf:
+          - type: string
+            minLength: 1
+          - type: array
+            items:
+              type: string
+              minLength: 1
+        parent_id:
+          type:
+          - string
+          - 'null'
+        pending:
+          anyOf:
+          - type: array
+            items:
+              type: string
+              minLength: 1
+          - type: object
+            properties:
+              ref:
+                type: object
+                properties:
+                  repository:
+                    type: string
+                    minLength: 1
+                  branch:
+                    type: string
+                    minLength: 1
+                  path:
+                    type: string
+                    minLength: 1
+                  revision:
+                    anyOf:
+                    - type: string
+                      pattern: ^[0-9a-f]{40}$
+                    - type: 'null'
+                required:
+                - path
+                additionalProperties: false
+              load:
+                enum:
+                - IMMEDIATE
+                - ON_DEMAND
+            required:
+            - ref
+            additionalProperties: false
+        role:
+          enum:
+          - ARCHITECT
+          - LEAD
+          - CODER
+        scope_ref:
+          type: object
+          properties:
+            repository:
+              type: string
+              minLength: 1
+            branch:
+              type: string
+              minLength: 1
+            path:
+              type: string
+              minLength: 1
+            revision:
+              anyOf:
+              - type: string
+                pattern: ^[0-9a-f]{40}$
+              - type: 'null'
+          required:
+          - path
+          additionalProperties: false
+        usage:
+          type: object
+        status:
+          enum:
+          - READY
+          - IN_PROGRESS
+          - COMPLETED
+          - BLOCKED
+        assignment_ref:
+          type: object
+          properties:
+            repository:
+              type: string
+              minLength: 1
+            branch:
+              type: string
+              minLength: 1
+            path:
+              type: string
+              minLength: 1
+            revision:
+              anyOf:
+              - type: string
+                pattern: ^[0-9a-f]{40}$
+              - type: 'null'
+          required:
+          - path
+          additionalProperties: false
+        authorization_migration:
+          type: object
+      required:
+      - id
+      - role
+      - next_action
+      - last_updated
+      additionalProperties: false

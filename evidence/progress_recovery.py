@@ -3,7 +3,7 @@ import argparse
 import json
 import subprocess
 from pathlib import Path, PurePosixPath
-from validate import load_document, record_errors, schema_errors
+from evidence_validator import load_document, record_errors, schema_errors
 
 FIELDS = ('completed','in_progress','pending','decisions','blockers','entries','evidence_refs')
 HERE = Path(__file__).parent

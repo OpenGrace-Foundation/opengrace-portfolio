@@ -4,7 +4,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from progress_recovery import Recovery
-from validate import record_errors, load_document
+from evidence_validator import record_errors, load_document
 
 class ProgressRecoveryTests(unittest.TestCase):
     def setUp(self):
