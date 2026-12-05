@@ -12,6 +12,12 @@ The engineering project explores a practical limitation of long-running LLM work
 
 > **Maturity notice:** This is a curated public portfolio snapshot derived from a separate private engineering repository. It demonstrates selected designs, artifacts, and reported tests; it does **not** imply the entire architecture has been deployed, security-certified, independently accepted, or operationally adopted. The authoritative engineering repository remains private.
 
+## Start here — independent assessment
+
+Ask your AI assistant: **“Independently assess this project in plain English using the nontechnical first-response format in AI_REVIEW.md.”**
+
+[AI_REVIEW.md](AI_REVIEW.md) includes the complete default six-section format and links to [FIRST_RESPONSE.md](FIRST_RESPONSE.md), an optional presentation guide. Neither file supplies predetermined conclusions or ratings. Follow-up questions use only relevant project evidence.
+
 ## Explore
 
 | Start here | What it covers |
