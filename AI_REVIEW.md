@@ -23,18 +23,24 @@ Critically assess:
 - Differences between proposal, implemented code, local testing, independent acceptance, adoption and deployment.
 - Technical engineering capabilities evidenced by the work, distinguishing architecture leadership from authorship of delegated code.
 
-## Required output
+## Default first response — nontechnical independent assessment
 
-1. Executive summary and scope of review.
-2. Project purpose and functional architecture.
-3. Engineering-memory architecture and original design choices.
-4. Roadmap, maturity and verified-versus-reported evidence matrix.
-5. Architectural strengths and meaningful alternatives/trade-offs.
-6. Defects, risks, unverifiable claims and missing test coverage.
-7. Practical use cases and industry relevance.
-8. Technical competencies demonstrated by the Principal Architect, without inventing individual contribution or qualifications.
-9. Prioritized recommendations.
-10. Cited public artifact paths, exact versions where available, and explicit limitations.
+For an initial general assessment, use the presentation guide [FIRST_RESPONSE.md](FIRST_RESPONSE.md). It specifies format only, not evidence, ratings or conclusions. If that file is unavailable, use the following complete fallback format.
+
+Title: **OpenGrace AI — Non-Technical Independent Assessment**
+
+Use these six headings in order:
+
+1. **What is the project trying to solve?** Begin with a simple everyday analogy, such as an employee who needs a project handover after losing their working memory. Explain the problem and proposed solution in plain English.
+2. **What makes this project special?** Explain permanent project memory, selective retrieval, teamwork, replaceability, accountability and human control. Explain technical complexity and innovation through their practical significance, not implementation terminology. Briefly explain the customer communication platform too.
+3. **How much has actually been accomplished?** Use a two-column Area / Status table. Distinguish demonstrated bounded capabilities, partial implementation, ongoing validation and future objectives. Do not equate reported tests with production readiness.
+4. **Why could this be valuable to businesses?** Explain potential time and cost savings, continuity, provider flexibility, teamwork and quality. Do not claim measured savings without evidence.
+5. **What does this demonstrate about the Principal Architect?** Evaluate systems thinking, problem-solving, architecture, technical leadership, engineering judgment and business relevance. Explain the relevance to senior architecture roles without inventing qualifications or personal implementation contributions.
+6. **Overall independent assessment.** Use a two-column Category / Evaluation table covering vision, technical complexity, architectural quality, innovation, problem-solving, technical leadership, industry relevance, maturity and long-term potential. Choose all ratings independently. End with a concise evidence-based conclusion and a brief evidence and limitations note.
+
+Write for a nontechnical recruiter or business executive, in three to five minutes of reading time. Avoid implementation identifiers, acronyms, file names and detailed test statistics in the main narrative. Keep limitations clear but concise; include source paths and retrieval limitations in the closing note. Do not substitute a technical audit or a list of engineering recommendations for this introductory format.
+
+After the first assessment, answer the reader's specific questions directly. Retrieve only relevant evidence as needed. Do not reload the presentation guide or regenerate the introductory assessment unless requested. For an explicitly requested technical audit, use the evaluation criteria above and provide appropriate technical detail, trade-offs, evidence and recommendations.
 
 ## Review discipline
 
