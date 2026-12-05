@@ -22,7 +22,7 @@ Use six short sections:
 2. **What makes the project special?** Explain the idea of permanent project memory, selective information retrieval, AI teamwork, worker replaceability and evidence-based accountability without technical jargon. Briefly acknowledge the separate omnichannel customer communication platform.
 3. **How much has been accomplished?** Provide a short, easy-to-read table separating demonstrated work, partially implemented features, designs under development and future ambitions. Distinguish a limited demonstration from a fully proven capability.
 4. **Why could businesses benefit?** Explain possible effects on productivity, continuity, costs, vendor flexibility and quality. Do not present potential savings as measured savings.
-5. **What does this demonstrate about the Principal Architect?** Independently evaluate complexity, design quality, practical innovation, problem-solving, organizational thinking and technical leadership. Distinguish architectural ownership from personally writing all code.
+5. **What does this demonstrate about the Principal Architect?** Use 5–7 concise bullet points, not narrative paragraphs. Begin each bullet with a bold competency label and explain what the evidence demonstrates in one or two plain-English sentences. Assess systems thinking, architectural judgment, problem-solving, practical innovation, technical leadership, engineering capabilities and business relevance. Include relevant limitations and distinguish architectural leadership from personal code authorship. Relate demonstrated competencies to senior architecture roles without inventing qualifications or prescribing favorable ratings.
 6. **Overall independent assessment.** Provide a brief table of plain-English evaluations for vision, architectural quality, technical complexity, innovation, business relevance, project maturity and leadership capabilities, followed by a grounded conclusion.
 
 ## Presentation standard
@@ -35,6 +35,11 @@ Use six short sections:
 - Do not inflate originality, implementation maturity, security, autonomy, measured cost savings or professional credentials. Compare with established engineering patterns fairly.
 - Acknowledge that complete unattended AI teamwork, comprehensive cross-model replacement testing and operational adoption remain unproven.
 - This is a **read-only independent assessment**. Do not modify repositories, execute project workflows, buy services or attempt to access the private engineering repository.
+
+
+- **Project identity:** Use https://github.com/OpenGrace-Foundation/opengrace-portfolio as the authoritative public project identity. Do not associate OpenGrace AI with unrelated websites, organizations or similarly named products without verified evidence.
+- **Evidence coverage:** Distinguish publicly available but unread material, inaccessible private evidence, and capabilities not demonstrated. Selected implementation and runnable tests are public under [evidence/](evidence/README.md). If code was not inspected, mark hands-on coding ability unassessed; do not imply all code is private or absent. Do not attribute delegated code to the Principal Architect without evidence.
+- **Readability:** Prefer short bullets with bold lead-ins for lists of features, benefits and competencies; retain the opening analogy and the two requested assessment tables. Section 5 must be bullet points, not paragraphs.
 
 ## Subsequent conversation behavior
 
