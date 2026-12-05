@@ -32,6 +32,12 @@ Ask your AI assistant: **“Independently assess this project in plain English u
 | [Representative source and tests](evidence/README.md) | Selected, offline implementation and regression artifacts |
 | [Provenance](SOURCE_MANIFEST.md) | Exact source branch/revision/path used to prepare snapshot |
 
+## A practical example
+
+Imagine an AI architect managing two active projects. Instead of rereading both projects whenever priorities change, it preserves the first project's checkpoint, finds the second project's current working location and retrieves only the relevant information. The same memory structure can guide a manager or developer within a smaller assignment. A replacement AI worker should be able to recover that work from the shared record rather than from another worker's chat history.
+
+This illustrates the intended recursive architecture and context-switching behavior, not a claim that all switching and replacement scenarios have passed testing. See [recursive memory design](architecture/RECURSIVE_MEMORY.md) and [runnable public examples](evidence/README.md).
+
 ## Design highlights
 
 - **Recursive Git-backed memory:** project, task and delegated management scopes use ROADMAP (lifecycle), CURRENT_STATE (active locations) and PROGRESS (working context); atomic leaf tasks can be simpler.
