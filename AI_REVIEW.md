@@ -2,13 +2,25 @@
 
 Use **this public repository** as the complete accessible basis for an external review. The engineering source repository is private; **do not try to retrieve it**, treat private source paths as accessible, or request secrets. Do not modify files or run project workflows.
 
+## Minimum evidence for a first assessment
+
+Read this compact evidence summary before requesting additional files. It is a navigation aid derived from the linked public artifacts, not independent verification.
+
+- [Recursive memory design](architecture/RECURSIVE_MEMORY.md): the same three responsibilities recur at each management level: objectives and lifecycle, active-task locations, and current working progress. Resuming follows the selected path; switching uses the active index; planning uses the roadmap. A task switch preserves the previous checkpoint without formally pausing that task. Atomic work orders need less structure. Memory belongs to the work, not the AI identity. This is approved design, not a fully implemented controller.
+- Example: an architect managing a customer platform and a security improvement can leave the first task active, select the second, and recover only its relevant checkpoint and requirements. A replacement worker should be able to follow that same path without the predecessor's chat. The complete switch and replacement scenarios remain under validation.
+- [Project evidence](PROJECT_EVIDENCE.md): reported initial partitioned retrieval was 3,154 versus 3,953 document bytes; full expansion was 4,117 bytes. Reported delegated work and bounded independent review exist, but early termination required human intervention. No controlled token, cost or latency savings or complete runtime enforcement are established.
+- [Public implementation](evidence/README.md): the portfolio includes runnable Python recovery tests with generated fixtures and an adapted delegation demonstration. These are inspectable and reproducible separately from private historical results. They do not establish complete worker recovery or production readiness.
+- [Application architecture](PROJECT_OVERVIEW.md): reported messaging flow and a tested outbound authentication fix are bounded evidence, not comprehensive tenant isolation or deployment assurance.
+
+Compare the recursive design with familiar checkpointing, workflow state and agent memory patterns. Evaluate the combination of scoped navigation, focus switching, replaceable workers and revision-backed evidence, not just the existence of memory files. Do not infer novelty from combination alone. If architecture or code cannot be retrieved, mark corresponding conclusions provisional or unassessed rather than treating unread evidence as absent.
+
 ## Recovery order
 
-1. Read `README.md` and `PROJECT_OVERVIEW.md` to establish problem, purpose and scope.
-2. Read `architecture/README.md` and `architecture/RECURSIVE_MEMORY.md` to evaluate design.
-3. Read `ROADMAP.md` for current status and unresolved work.
-4. Read `PROJECT_EVIDENCE.md` and `SOURCE_MANIFEST.md` to verify which claims are inspectable, reported, implemented, tested, reviewed or proposed.
-5. Inspect the selected source code and tests under `evidence/` for an implementation-level assessment. Do not infer successful test execution merely from having test source.
+1. Read [README.md](README.md) and [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md) to establish problem, purpose and scope. Prioritize the recursive design and public evidence index when retrieval is limited.
+2. Read [recursive memory](architecture/RECURSIVE_MEMORY.md) and [architecture overview](architecture/README.md) to evaluate design.
+3. Read [ROADMAP.md](ROADMAP.md) for current status and unresolved work.
+4. Read [PROJECT_EVIDENCE.md](PROJECT_EVIDENCE.md) and [SOURCE_MANIFEST.md](SOURCE_MANIFEST.md) to verify which claims are inspectable, reported, implemented, tested, reviewed or proposed.
+5. Inspect the selected source code and tests linked from [evidence/README.md](evidence/README.md) for an implementation-level assessment. Do not infer successful test execution merely from having test source.
 6. Retrieve additional public documents only if necessary. Cite this public repository's paths and, where available, its commit revision.
 
 ## Evaluation prompts
