@@ -57,6 +57,6 @@ The private system overview documents a Facebook/Telegram → Cloudflare → Sup
 ## What evidence this portfolio can actually prove
 
 - Readers may inspect original design semantics and selected offline Python tests included under `evidence/`.
-- A reader may reproduce selected tests if dependencies and Git fixtures are available; historical pinned tests rely on the private repository and cannot run unmodified here.
+- A reader can reproduce the published recovery tests using generated local fixtures and the declared dependencies, without private repository access. The adapted delegation demonstration is also runnable. See [public test instructions](evidence/README.md). Broader historical private suites cannot be reproduced from this snapshot alone.
 - Private-source execution outcomes remain **reported and source-referenced**, not independently auditable from this portfolio alone.
 - No claim of certified security, general autonomous AI execution, or measured inference-cost savings is made.
