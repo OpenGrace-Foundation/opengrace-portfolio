@@ -21,7 +21,8 @@ The engineering project explores a practical limitation of long-running LLM work
 | [Recursive memory decision](architecture/RECURSIVE_MEMORY.md) | ROADMAP, CURRENT_STATE, PROGRESS, roles and recovery |
 | [Roadmap and maturity](ROADMAP.md) | Completed technical demonstrations and outstanding work |
 | [Evidence and measurements](PROJECT_EVIDENCE.md) | Verified scope, reported results, limits and provenance |
-| [Review independently](AI_REVIEW.md) | AI review prompt and evaluator protocol |
+| [First-response guide](FIRST_RESPONSE.md) | One-time plain-English executive overview for first-time visitors |
+| [Review independently](AI_REVIEW.md) | Evidence-based review and deeper technical evaluation |
 | [Representative source and tests](evidence/README.md) | Selected, offline implementation and regression artifacts |
 | [Provenance](SOURCE_MANIFEST.md) | Exact source branch/revision/path used to prepare snapshot |
 
@@ -35,7 +36,7 @@ The engineering project explores a practical limitation of long-running LLM work
 
 ### Reviewers and recruiters
 
-Start with [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md), then [PROJECT_EVIDENCE.md](PROJECT_EVIDENCE.md). For an independent AI assessment, give the evaluator this public repository URL and ask it to follow [AI_REVIEW.md](AI_REVIEW.md).
+**For a first-time AI assessment:** start with this README and [AI_REVIEW.md](AI_REVIEW.md), then read [FIRST_RESPONSE.md](FIRST_RESPONSE.md) **once** to produce a plain-English executive overview. For follow-up questions, retrieve only relevant project documents; do not reload the introductory guide unless asked. For a deeper technical assessment, use [AI_REVIEW.md](AI_REVIEW.md).
 
 **Do not request access to the private engineering repository just to read this portfolio.** The documents and selected offline code needed for a bounded review are included here.
 
